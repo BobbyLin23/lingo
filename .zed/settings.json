@@ -1,0 +1,51 @@
+{
+	"lsp": {
+		"biome": {
+			"settings": {
+				"require_config_file": true,
+				"goto_definition": true
+			}
+		}
+	},
+	"languages": {
+		"JavaScript": {
+			"language_servers": ["!oxfmt", "!eslint", "!oxlint", "..."],
+			"format_on_save": "on",
+			"formatter": {
+				"language_server": {
+					"name": "biome"
+				}
+			},
+			"code_actions_on_format": {
+				"source.fixAll.biome": true,
+				"source.organizeImports.biome": true
+			}
+		},
+		"TypeScript": {
+			"language_servers": ["!oxfmt", "!eslint", "!oxlint", "..."],
+			"format_on_save": "on",
+			"formatter": {
+				"language_server": {
+					"name": "biome"
+				}
+			},
+			"code_actions_on_format": {
+				"source.fixAll.biome": true,
+				"source.organizeImports.biome": true
+			}
+		},
+		"Svelte": {
+			"language_servers": ["!oxfmt", "!eslint", "!oxlint", "..."],
+			"format_on_save": "on",
+			"formatter": {
+				"language_server": {
+					"name": "biome"
+				}
+			},
+			"code_actions_on_format": {
+				"source.fixAll.biome": true,
+				"source.organizeImports.biome": true
+			}
+		}
+	}
+}
