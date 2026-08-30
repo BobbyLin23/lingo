@@ -23,7 +23,7 @@ import Button from "$lib/components/ui/button/button.svelte";
     >
       Learn, practice, and master new languages with Lingo.
     </h1>
-    <div>
+    <div class="flex flex-col items-center gap-y-3 max-w-82.5 w-full">
       <ClerkLoading>
         <LoaderCircleIcon class="size-5 text-muted-foreground animate-spin" />
       </ClerkLoading>

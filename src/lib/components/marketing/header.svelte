@@ -12,9 +12,7 @@ import Button from "../ui/button/button.svelte";
 </script>
 
 <header class="h-20 w-full border-2 border-slate-200 px-4">
-  <div
-    class="lg:max-w-screen-5xl mx-auto flex items-center justify-between h-full"
-  >
+  <div class="lg:max-w-5xl mx-auto flex items-center justify-between h-full">
     <div class="pt-8 pl-4 pb-7 flex items-center gap-x-3">
       <img src={Mascot} height={40} width={40} alt="Mascot">
       <h1 class="text-2xl font-extrabold text-green-600 tracking-wide">
